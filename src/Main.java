@@ -6,7 +6,7 @@ public class Main {
 
         count_function(10000000);
 
-        int[] RandomArrayGenerator = new int[10000];
+        int[] RandomArrayGenerator = new int[1000000];
         insertionSort(RandomArrayGenerator);
         
         // Stop measuring execution time
@@ -34,4 +34,24 @@ public class Main {
             array[j + 1] = key;
         }
     }
+    public static void selectionSort(int[] array) {
+        int n = array.length;
+
+        for (int i = 0; i < n - 1; i++) {
+            int minIndex = i;
+
+            // Find the index of the smallest element in the unsorted part
+            for (int j = i + 1; j < n; j++) {
+                if (array[j] < array[minIndex]) {
+                    minIndex = j;
+                }
+            }
+
+            // Swap the found minimum element with the first unsorted element
+            int temp = array[minIndex];
+            array[minIndex] = array[i];
+            array[i] = temp;
+        }
+    }
+
 }
