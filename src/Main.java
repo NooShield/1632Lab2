@@ -7,7 +7,7 @@ public class Main {
         count_function(10000000);
 
         int[] RandomArrayGenerator = new int[1000000];
-        insertionSort(RandomArrayGenerator);
+        selectionSort(RandomArrayGenerator);
         
         // Stop measuring execution time
         long endTime = System.nanoTime();
