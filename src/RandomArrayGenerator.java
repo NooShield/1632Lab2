@@ -8,7 +8,7 @@ public class RandomArrayGenerator {
         Random rand = new Random();
 
         for (int i = 0; i < size; i++) {
-            randomArray[i] = rand.nextInt(1000); // Generates integers from 0 to 999
+            randomArray[i] = rand.nextInt(10000); // Generates integers from 0 to 999
         }
 
         // Optional: Print first 10 elements to verify
@@ -16,4 +16,5 @@ public class RandomArrayGenerator {
             System.out.println("Element " + i + ": " + randomArray[i]);
         }
     }
+
 }
