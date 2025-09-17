@@ -6,7 +6,7 @@ public class Main {
 
         count_function(10000000);
 
-        int[] RandomArrayGenerator = new int[1000000];
+        int[] RandomArrayGenerator = new int[100000];
         selectionSort(RandomArrayGenerator);
         
         // Stop measuring execution time
@@ -53,5 +53,49 @@ public class Main {
             array[i] = temp;
         }
     }
+    public static void heapSort(int[] array) {
+        int n = array.length;
+
+        // Build max heap
+        for (int i = n / 2 - 1; i >= 0; i--) {
+            heapify(array, n, i);
+        }
+
+        // Extract elements from heap one by one
+        for (int i = n - 1; i > 0; i--) {
+            // Move current root to end
+            int temp = array[0];
+            array[0] = array[i];
+            array[i] = temp;
+
+            // Call max heapify on the reduced heap
+            heapify(array, i, 0);
+        }
+    }
+
+    // 🧱 Heapify a subtree rooted at index i
+    public static void heapify(int[] array, int heapSize, int i) {
+        int largest = i;
+        int left = 2 * i + 1;
+        int right = 2 * i + 2;
+
+        if (left < heapSize && array[left] > array[largest]) {
+            largest = left;
+        }
+
+        if (right < heapSize && array[right] > array[largest]) {
+            largest = right;
+        }
+
+        if (largest != i) {
+            int swap = array[i];
+            array[i] = array[largest];
+            array[largest] = swap;
+
+            // Recursively heapify the affected subtree
+            heapify(array, heapSize, largest);
+        }
+    }
+
 
 }

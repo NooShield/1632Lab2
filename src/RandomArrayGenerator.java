@@ -13,7 +13,7 @@ public class RandomArrayGenerator {
         
         Main.insertionSort(randomArray);
         Main.selectionSort(randomArray);
-
+        Main.heapSort(randomArray);
         // Optional: Print first 10 elements to verify
         for (int i = 0; i < 10; i++) {
             System.out.println("Element " + i + ": " + randomArray[i]);
