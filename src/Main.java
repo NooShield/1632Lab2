@@ -35,6 +35,20 @@ public class Main {
 
             array[j + 1] = key;
         }
+        //Array Size	Time (ms)
+        //10000	0
+        //100000	3
+        //100000	4
+        //100000	2
+        //100000	3
+        //1000000	10
+        //1000000	9
+        //1000000	7
+        //1000000	10
+        //10000000	30
+        //10000000	30
+        //10000000	27
+        //10000000	28
     }
     public static void selectionSort(int[] array) {
         int n = array.length;
@@ -54,6 +68,18 @@ public class Main {
             array[minIndex] = array[i];
             array[i] = temp;
         }
+        //1000	    4
+        //1000	    4
+        //1000	    3
+        //1000	    3
+        //10000	    24
+        //10000	    23
+        //10000	    22
+        //10000	    30
+        //100000	1427
+        //100000	1520
+        //100000	1465
+        //100000	1460
     }
     public static void heapSort(int[] array) {
         int n = array.length;
@@ -73,6 +99,18 @@ public class Main {
             // Call max heapify on the reduced heap
             heapify(array, i, 0);
         }
+        //10000	    1
+        //10000	    0
+        //10000	    0
+        //10000	    1
+        //100000	3
+        //100000	3
+        //100000	3
+        //100000	4
+        //1000000	14
+        //1000000	10
+        //1000000	14
+        //1000000	13
     }
 
     // 🧱 Heapify a subtree rooted at index i
@@ -98,6 +136,19 @@ public class Main {
             heapify(array, heapSize, largest);
         }
     }
+    //Java.sort Results
+    //10000	    0
+    //10000	    0
+    //10000	    0
+    //10000	    0
+    //100000	2
+    //100000	1
+    //100000	2
+    //100000	2
+    //1000000	8
+    //1000000	7
+    //1000000	8
+    //1000000	6
 
 
 }
