@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 
 public class Main {
     public static void main(String[] args) {
@@ -6,8 +8,8 @@ public class Main {
 
         count_function(10000000);
 
-        int[] RandomArrayGenerator = new int[100000];
-        selectionSort(RandomArrayGenerator);
+        int[] RandomArrayGenerator = new int[1000000];
+        Arrays.sort(RandomArrayGenerator);
         
         // Stop measuring execution time
         long endTime = System.nanoTime();
